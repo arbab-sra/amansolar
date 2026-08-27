@@ -11,6 +11,7 @@ import SolarCalculator from '@/components/SolarCalculator';
 import ProductsSection from '@/components/ProductsSection';
 import PortfolioSection from '@/components/PortfolioSection';
 import TestimonialsSection from '@/components/TestimonialsSection';
+import FaqSection from '@/components/FaqSection';
 import LeadQuoteModal from '@/components/LeadQuoteModal';
 import Footer from '@/components/Footer';
 
@@ -51,6 +52,9 @@ export default function Home() {
 
       {/* Client Testimonials */}
       <TestimonialsSection />
+
+      {/* FAQ Accordion Section */}
+      <FaqSection />
 
       {/* Footer */}
       <Footer onOpenQuote={handleOpenQuoteModal} />
