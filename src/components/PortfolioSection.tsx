@@ -16,7 +16,7 @@ export default function PortfolioSection() {
       type: 'Aman Integrated BIPV Roof',
       capacity: '500 kW Peak',
       annualGen: '7,50,000 kWh',
-      image: '/images/industrial.jpg',
+      image: '/images/industrial-shed.jpg',
       highlights: 'Replaced deteriorating asbestos roof sheet completely. Pays back in 2.8 years with 40% tax depreciation benefit.',
     },
     {
@@ -27,7 +27,7 @@ export default function PortfolioSection() {
       type: '25 kW Integrated Solar Roof',
       capacity: '25 kW Peak',
       annualGen: '38,000 kWh',
-      image: '/images/residential.jpg',
+      image: '/images/roof-bipv.jpg',
       highlights: 'Zero visible aluminum frames. Flush glass tiles compliment modern architecture, powering EV charging and AC units.',
     },
     {
@@ -38,7 +38,7 @@ export default function PortfolioSection() {
       type: 'Industrial Solar Shed',
       capacity: '1,200 kW Peak',
       annualGen: '18,20,000 kWh',
-      image: '/images/hero-roof.jpg',
+      image: '/images/industrial.jpg',
       highlights: 'Withstood Severe Cyclone Tauktae with 220 km/h wind gusts with zero structural damage.',
     },
     {
@@ -49,7 +49,7 @@ export default function PortfolioSection() {
       type: 'BIPV Roofing & Net Metering',
       capacity: '150 kW Peak',
       annualGen: '2,25,000 kWh',
-      image: '/images/industrial.jpg',
+      image: '/images/residential.jpg',
       highlights: 'Reduced monthly government electricity bill from ₹4.5 Lakhs down to net zero grid exports.',
     },
   ];
