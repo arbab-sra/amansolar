@@ -1,7 +1,8 @@
 'use client';
 
 import React from 'react';
-import { Sparkles, ArrowRight, Zap, CheckCircle2, ShieldCheck, Gift, Clock, Flame } from 'lucide-react';
+import { Sparkles, ArrowRight, CheckCircle2, Gift, Flame } from 'lucide-react';
+import { siteConfig } from '@/config/site';
 
 interface SpecialOffersProps {
   onOpenQuote: () => void;
@@ -12,9 +13,9 @@ export default function SpecialOffers({ onOpenQuote }: SpecialOffersProps) {
     {
       capacity: '2 KW Solar System',
       badge: 'Popular for Small Homes',
-      effectivePrice: '₹50,000',
-      originalNote: 'After ₹90,000 Govt Subsidy',
-      subsidy: '₹90,000',
+      effectivePrice: siteConfig.offers.twoKw.price,
+      originalNote: `After ${siteConfig.offers.twoKw.subsidy} Govt Subsidy`,
+      subsidy: siteConfig.offers.twoKw.subsidy,
       monthlySavings: '₹2,000',
       yearlySavings: '₹24,000',
       thirtyYearSavings: '₹7,20,000',
@@ -24,9 +25,9 @@ export default function SpecialOffers({ onOpenQuote }: SpecialOffersProps) {
     {
       capacity: '3 KW Solar System',
       badge: '🔥 Most Popular Offer',
-      effectivePrice: '₹72,000',
-      originalNote: 'After ₹1,08,000 Govt Subsidy',
-      subsidy: '₹1,08,000',
+      effectivePrice: siteConfig.offers.threeKw.price,
+      originalNote: `After ${siteConfig.offers.threeKw.subsidy} Govt Subsidy`,
+      subsidy: siteConfig.offers.threeKw.subsidy,
       monthlySavings: '₹3,000',
       yearlySavings: '₹36,000',
       thirtyYearSavings: '₹10,80,000',
@@ -36,9 +37,9 @@ export default function SpecialOffers({ onOpenQuote }: SpecialOffersProps) {
     {
       capacity: '5 KW Solar System',
       badge: 'Ideal for Large Villas & Offices',
-      effectivePrice: '₹1,72,000',
-      originalNote: 'After ₹1,08,000 Govt Subsidy',
-      subsidy: '₹1,08,000',
+      effectivePrice: siteConfig.offers.fiveKw.price,
+      originalNote: `After ${siteConfig.offers.fiveKw.subsidy} Govt Subsidy`,
+      subsidy: siteConfig.offers.fiveKw.subsidy,
       monthlySavings: '₹5,000',
       yearlySavings: '₹60,000',
       thirtyYearSavings: '₹18,00,000',
@@ -57,7 +58,7 @@ export default function SpecialOffers({ onOpenQuote }: SpecialOffersProps) {
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-bold uppercase tracking-widest">
             <Gift className="w-4 h-4 text-amber-400" />
-            Official Aman Solar Government Subsidy Packages
+            Official {siteConfig.name} Government Subsidy Packages
           </div>
 
           <h2 className="text-3xl sm:text-5xl font-black tracking-tight">
@@ -66,7 +67,7 @@ export default function SpecialOffers({ onOpenQuote }: SpecialOffersProps) {
           </h2>
 
           <p className="text-base sm:text-lg text-slate-300">
-            Avail government subsidies up to <strong className="text-amber-400 font-bold">₹1,08,000</strong> on top-quality solar rooftop installations. Limited period packages!
+            Avail government subsidies up to <strong className="text-amber-400 font-bold">{siteConfig.offers.threeKw.subsidy}</strong> on top-quality solar rooftop installations. Limited period packages!
           </p>
         </div>
 
@@ -142,7 +143,7 @@ export default function SpecialOffers({ onOpenQuote }: SpecialOffersProps) {
                     अनुमानित बचत (Estimated Savings):
                   </div>
 
-                  <div className="grid grid-cols-3 gap-2 text-center">
+                  <div className="grid grid-cols-3 gap-1.5 sm:gap-2 text-center">
                     <div className="p-2.5 rounded-xl bg-slate-950 border border-white/10">
                       <div className="text-[10px] text-slate-400">प्रति माह (Monthly)</div>
                       <div className="text-sm font-black text-amber-400 font-mono mt-0.5">{offer.monthlySavings}</div>

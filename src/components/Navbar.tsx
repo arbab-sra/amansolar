@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { Sun, Calculator, Menu, X, Moon, Sparkles, PhoneCall, MessageCircle } from 'lucide-react';
+import { siteConfig } from '@/config/site';
 
 interface NavbarProps {
   onOpenQuote: () => void;
@@ -110,11 +111,11 @@ export default function Navbar({ onOpenQuote }: NavbarProps) {
             {/* Call Action & Get Quote Button */}
             <div className="flex items-center gap-2.5 shrink-0">
               <a
-                href="tel:+917011709118"
+                href={`tel:+91${siteConfig.phone}`}
                 className="flex items-center gap-1.5 text-xs font-bold text-amber-400 hover:text-amber-300 bg-slate-900/90 border border-amber-500/30 px-3 py-2 rounded-xl transition-all whitespace-nowrap"
               >
                 <PhoneCall className="w-3.5 h-3.5 text-amber-400 shrink-0" />
-                <span>+91 7011709118</span>
+                <span>{siteConfig.phoneDisplay}</span>
               </a>
 
               <button
@@ -132,11 +133,11 @@ export default function Navbar({ onOpenQuote }: NavbarProps) {
           {/* Mobile & Tablet Control Buttons (Visible on screens < 1280px) */}
           <div className="flex items-center gap-2 xl:hidden shrink-0">
             <a
-              href="tel:+917011709118"
+              href={`tel:+91${siteConfig.phone}`}
               className="p-2 rounded-xl bg-slate-900 border border-amber-500/30 text-amber-400 text-xs font-bold flex items-center gap-1.5 whitespace-nowrap"
             >
               <PhoneCall className="w-4 h-4 shrink-0" />
-              <span className="hidden sm:inline">+91 7011709118</span>
+              <span className="hidden sm:inline">{siteConfig.phone}</span>
             </a>
 
             <button
